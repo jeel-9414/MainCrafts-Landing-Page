@@ -1,0 +1,505 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.nav {
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 6.5%;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5eaf5;
+}
+
+#Logo {
+    height: 55px;
+    width: 180px;
+    object-fit: contain;
+}
+
+.ele {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.nav span {
+    color: #0b1b3f;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    position: relative;
+}
+
+.nav span::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #0645d9;
+    bottom: -8px;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+.nav span:hover::after {
+    width: 100%;
+}
+
+.nav span:hover {
+    color: #0645d9;
+}
+
+.nav button {
+    background-color: #0645d9;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.foot {
+    width: 100%;
+    background-color: #0b1b3f;
+    color: white;
+    padding: 20px 6.5%;
+    box-sizing: border-box;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer #Logo {
+    height: 45px;
+    width: 140px;
+}
+
+footer p {
+    font-size: 13px;
+}
+
+footer span {
+    font-size: 13px;
+    cursor: pointer;
+}
+.hero {
+    height: 350px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 8.5%;
+    box-sizing: border-box;
+
+    background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.15)), url("hero-img.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    width: 60%;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #0b1b3f;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: #0645d9;
+    font-size: 65px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #34466d;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+.hero-content button {
+    background-color: #0645d9;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.hero-content button i {
+    margin-left: 5px;
+}
+
+.features {
+    padding: 18px 6.5% 25px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.heading h2 {
+    color: #0b1b3f;
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.heading p {
+    color: #52617d;
+    font-size: 14px;
+    margin: 3px 0 20px;
+}
+
+.feature-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.card {
+    width: 25%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 18px;
+    border: 1px solid #e8edf5;
+    border-radius: 8px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #8aafff;
+    transform: translateY(-3px);
+}
+
+.card i {
+    font-size: 35px;
+    color: #1760d5;
+}
+
+.card h3 {
+    font-size: 14px;
+    color: #0b1b3f;
+    margin: 0 0 4px;
+    font-weight: 600;
+}
+
+.card p {
+    font-size: 12px;
+    color: #53617a;
+    margin: 0;
+}
+
+.services {
+    padding: 0 6.5% 22px;
+    text-align: center;
+}
+
+.service-box {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.service-card {
+    width: 215px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    padding: 11px;
+    border: 1px solid #e5eaf5;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    background-color: #f5f8ff;
+    border-color: #9ab9f5;
+}
+
+.service-card i {
+    font-size: 21px;
+    color: #1760d5;
+}
+
+.service-card span {
+    font-size: 13px;
+    font-weight: 500;
+    color: #0b1b3f;
+}
+
+.cta {
+    margin: 0 6.5% 12px;
+    padding: 17px 6%;
+    background-color: #0b3475;
+    border-radius: 9px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.cta h2 {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.cta p {
+    font-size: 13px;
+    color: #e0e9fa;
+    margin: 3px 0 0;
+}
+
+.cta button {
+    background-color: white;
+    color: #0b1b3f;
+    border: none;
+    padding: 11px 25px;
+    border-radius: 25px;
+    font-family: "Poppins", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cta button:hover {
+    background-color: #eaf1ff;
+}
+
+.cta button i {
+    margin-left: 5px;
+}
+
+.foot {
+    width: 100%;
+    background-color: #101d38;
+    color: white;
+    padding: 14px 6.5%;
+    box-sizing: border-box;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer #Logo {
+    height: 42px;
+    width: 160px;
+    object-fit: contain;
+}
+
+footer p {
+    font-size: 12px;
+    color: #e1e5ed;
+}
+
+.footer-links {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 12px;
+    color: #e1e5ed;
+}
+
+.footer-links span {
+    cursor: pointer;
+}
+
+.footer-links span:hover {
+    color: #70a5ff;
+}
+
+.social {
+    display: flex;
+    gap: 10px;
+}
+
+.social i {
+    height: 34px;
+    width: 34px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #263956;
+    border-radius: 50%;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.social i:hover {
+    background-color: #1760d5;
+}
+
+.dropdown {
+    position: relative;
+    cursor: pointer;
+}
+
+.dropdown span {
+    color: #0b1b3f;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.dropdown span i {
+    font-size: 11px;
+    margin-left: 3px;
+}
+
+.dropdown-menu {
+    top: 100%;
+    left: 0;
+    padding-top: 8px;
+    width: 170px;
+    position: absolute;
+    display: none;
+    background-color: white;
+    border: 1px solid #e5eaf5;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    z-index: 10;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 10px 14px;
+    text-decoration: none;
+    color: #0b1b3f;
+    font-size: 13px;
+}
+
+.dropdown-menu a:hover {
+    background-color: #f0f5ff;
+    color: #0645d9;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .nav {
+        padding: 0 4%;
+    }
+
+    .ele {
+        gap: 15px;
+    }
+
+    .nav span {
+        font-size: 12px;
+    }
+
+    .hero {
+        height: 350px;
+        padding: 0 5%;
+        background-position: center;
+    }
+
+    .hero-content {
+        width: 80%;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .hero-content h1 span {
+        font-size: 45px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .feature-box {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 40%;
+    }
+
+    .service-box {
+        flex-wrap: wrap;
+    }
+
+    .cta {
+        padding: 15px;
+    }
+
+    footer {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav {
+        height: auto;
+        padding: 15px 4%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .ele {
+        gap: 18px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .hero-content h1 span {
+        font-size: 40px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .service-card {
+        width: 100%;
+    }
+
+    .cta {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
