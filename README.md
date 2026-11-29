@@ -24,6 +24,10 @@ This project is a landing page designed to present MainCrafts Technology's servi
 - Google Fonts (Poppins)
 - Font Awesome Icons
 
+#Project Layout
+![Uploading landPage.png…]()
+
+
 ## Project Structure
 
 ```text
