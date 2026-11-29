@@ -1,6 +1,3 @@
-# MainCrafts-Landing-Page
-A responsive landing page for MainCrafts Technology.
-
 # MainCrafts Landing Page
 
 A clean and responsive landing page created for MainCrafts Technology as part of an internship task.
