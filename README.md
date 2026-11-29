@@ -1,4 +1,4 @@
-# MainCrafts Landing Page
+<img width="1533" height="857" alt="landPage" src="https://github.com/user-attachments/assets/a4b336bd-33a8-4547-a02d-0708be7dea1d" /># MainCrafts Landing Page
 
 A clean and responsive landing page created for MainCrafts Technology as part of an internship task.
 
@@ -24,8 +24,8 @@ This project is a landing page designed to present MainCrafts Technology's servi
 - Google Fonts (Poppins)
 - Font Awesome Icons
 
-#Project Layout
-![Uploading landPage.png…]()
+##Project Layout
+<img src="C:\Users\nikul\Pictures\Screenshots\landPage.png"/>
 
 
 ## Project Structure
