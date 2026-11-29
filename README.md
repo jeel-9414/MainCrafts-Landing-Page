@@ -25,7 +25,7 @@ This project is a landing page designed to present MainCrafts Technology's servi
 - Font Awesome Icons
 
 ## Project Layout
-<img width="800" height="600" alt="landPage" src="https://github.com/user-attachments/assets/a4b336bd-33a8-4547-a02d-0708be7dea1d" />
+<img width="1500" height="800" alt="landPage" src="https://github.com/user-attachments/assets/a4b336bd-33a8-4547-a02d-0708be7dea1d" />
 
 
 ## Project Structure
